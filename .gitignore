@@ -1,0 +1,25 @@
+# Node.js
+node_modules/
+npm-debug.log
+yarn-error.log
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Mac
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+ml_engine/dataset.csv
+demo_test.py
+test_integration.py
+frontend/dist/
