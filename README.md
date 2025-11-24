@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 #  SentinelScan - AI-Powered Secret Detection System
 
 SentinelScan is a production-grade **Credential & Secret Leakage Detection System** designed to identify hardcoded secrets, API keys, and credentials in source code. Unlike traditional regex-based scanners, SentinelScan utilizes a **hybrid detection engine** combining:
@@ -179,6 +178,3 @@ Contributions are welcome! Please follow these steps:
 ## 📄 License
 
 Distributed under the MIT License. See `LICENSE` for more information.
-=======
-# sentinel-scan
->>>>>>> e6612ae4014b6b62bc4b89c8d85d2e108706abd9
